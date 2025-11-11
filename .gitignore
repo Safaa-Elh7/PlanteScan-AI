@@ -1,0 +1,26 @@
+# --- Environnements virtuels ---
+venv/
+__pycache__/
+.env
+*.pyc
+
+# --- Fichiers système macOS ---
+.DS_Store
+
+# --- Checkpoints et cache ---
+*.ipynb_checkpoints
+.cache/
+logs/
+tmp/
+
+# --- Données volumineuses ---
+Dataset/
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.tflite
+
+# --- Autres ---
+.idea/
+.vscode/
